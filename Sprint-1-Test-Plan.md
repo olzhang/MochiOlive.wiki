@@ -6,6 +6,7 @@
 * Make sure that you are redirected to admin dashboard page. 
 * Make sure table with list of restaurants and corresponding information is on the right hand side of the page. 
 * Scroll down the table and note the following information: rating is sorted in descending order data is placed in the correct columns 
+
 **User Story 1b**
 Clicking the filter button on the admin dashboard will cause invalid entries (i.e. entries without a restaurant name or address) to be removed from the table in the admin view and the table in the web app homepage. 
 Clicking the filter button will only remove the invalid entries and not modify or remove the valid entries. 
