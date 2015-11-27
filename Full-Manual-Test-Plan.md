@@ -1,6 +1,6 @@
 > User Stories:
-As an admin, I want to see the updated parsed data in table format so that I can review it before publishing;
-As a user, I want to see happy hour locations in a table sorted by rating so that I can make a decision on which happy hour location to go to. 
+[EPIC 1]As an admin, I want to see the updated parsed data in table format so that I can review it before publishing;
+[EPIC 3]As a user, I want to see happy hour locations in a table sorted by rating so that I can make a decision on which happy hour location to go to. 
 
 * Navigate to <webapp_url>/happy-hour-restaurants/
 * Scroll through table on right hand side and check to see that data is placed in correct columns. 
@@ -10,12 +10,12 @@ As a user, I want to see happy hour locations in a table sorted by rating so tha
 * Make sure table with list of restaurants and corresponding information is on the right hand side of the page. 
 * Scroll down the table and note the following information: rating is sorted in descending order data is placed in the correct columns 
 
-> User Story: As an admin, I want to be able to filter the parsed data so that I can remove invalid entries that have no restaurant names nor addresses. 
+> [EPIC 1]User Story: As an admin, I want to be able to filter the parsed data so that I can remove invalid entries that have no restaurant names nor addresses. 
 
 * Clicking the filter button on the admin dashboard will cause invalid entries (i.e. entries without a restaurant name or address) to be removed from the table in the admin view and the table in the web app homepage. 
 * Clicking the filter button will only remove the invalid entries and not modify or remove the valid entries. 
 
-> User Story: As an admin, I want a dashboard to import data periodically from the Yelp API so that I can make sure that our app has the most updated data for the users.
+> [EPIC 2]User Story: As an admin, I want a dashboard to import data periodically from the Yelp API so that I can make sure that our app has the most updated data for the users.
 
 * Clicking on the button will cause redirect to intermediate page and then reload back to the admin page
 * Clicking on the button will cause the data to be updated (it will add the new entry to the table that has no duplicate) - this does not cover having a modified single attribute. This case will create another entry
@@ -28,7 +28,7 @@ As a user, I want to see happy hour locations in a table sorted by rating so tha
 * If the admin username and password entered is incorrect, then the user will not be directed to the admin dashboard.
 * If the user tries to access the admin dashboard by directly copying and paste the dashboard url into the address bar <webapp_url>/admin/dashboard/ while not logged in as admin, the dashboard url will redirect to the login page 
 
-> User Story: As a user, I want to see happy hour locations on the part of map I'm currently viewing so that I can choose a restaurant I can go to. 
+> [EPIC 3]User Story: As a user, I want to see happy hour locations on the part of map I'm currently viewing so that I can choose a restaurant I can go to. 
 
 * Navigate to <webapp_url>/happy-hour-restaurants/
 * Make sure map is on the right hand side of the page and is properly loaded and there are map markers. 
@@ -45,7 +45,7 @@ As a user, I want to see happy hour locations in a table sorted by rating so tha
 * Continue clicking on clusters until only marker(s)/pin(s) are in view. 
 * Click on pin/marker and make sure pop-up appears. 
 
-> User story: As a user, I want to be able to see a route on the map to the restaurant of my choice so that I know how to get to the restaurant.
+> [EPIC 5]User story: As a user, I want to be able to see a route on the map to the restaurant of my choice so that I know how to get to the restaurant.
 
 * When we click the marker, the infowindow will appear and the infowindow will have plot direction (as signed in as a guest, logged user)
 * The pop up to ask user location will appear when we go to the map page
@@ -56,7 +56,7 @@ As a user, I want to see happy hour locations in a table sorted by rating so tha
 * When the user re-clicks plot the direction button (when it is displaying route already in the map) the route will disappear
 * When the user clicks on different marker after the user plots the direction for the other restaurant, the route will no longer be displayed.
 
-> User Story: As a user, I want the option to be able to log in using Twitter account so that I do not have to create a new account in the web application.
+> [EPIC 4]User Story: As a user, I want the option to be able to log in using Twitter account so that I do not have to create a new account in the web application.
 
 * Navigate to MochiOlive Happy Hour homepage. 
 * Make sure that there is a Twitter login button.
@@ -67,7 +67,7 @@ As a user, I want to see happy hour locations in a table sorted by rating so tha
 * On the main happy hour page, user should be able to see and click a logout button.
 * Upon clicking the “logout” button will display a message to the user that says “successfully logged out” and the user needs to log-in again to go to the guest page. 
 
-> User Story: As a user, I want to be able to tweet about the happy hour restaurants so that I can share my experience with my followers.
+> [EPIC 4]User Story: As a user, I want to be able to tweet about the happy hour restaurants so that I can share my experience with my followers.
 
 * For any of the guest, registered user, twitter user (except Admin) happy hour pages, click on any restaurant to view pop up.
 * Verify that a “Tweet my experience” button exist in the pop up. 
@@ -76,7 +76,7 @@ As a user, I want to see happy hour locations in a table sorted by rating so tha
 * Verify that successful tweet visible on their(user) twitter page.
 * Verify that the same process works on another restaurant, except that the tweet dialog message would be specific to that restaurant as well. 
 
-> User Story: As a registered user, I want to be able to save certain restaurants to a “favourite” page so that I can easily view my favourite restaurants.
+> [EPIC 3]User Story: As a registered user, I want to be able to save certain restaurants to a “favourite” page so that I can easily view my favourite restaurants.
 
 * For the registered user happy hour page, click on any restaurant to view pop up.
 * Verify that a “Favorite” button exist in the pop up. 
@@ -93,7 +93,7 @@ As a user, I want to see happy hour locations in a table sorted by rating so tha
 * Click on the “Get Route” button and verify that a route is plotted from the user to the  restaurant. 
 * Verify that if user did not add any restaurants as their favorite, then their personal favorite page would have a message telling them that they do not have any restaurants marked as favorites.
 
-> User Story: As a new user, I want to be able to register an account with the app so that I can use the favourite option available for registered users(refer to epic 3).
+> [EPIC 5]User Story: As a new user, I want to be able to register an account with the app so that I can use the favourite option available for registered users(refer to epic 3).
 
 * User story register new account
 * Verify that there is a form with input fields for the new user to enter in an username, email, password, and confirm the entered password
@@ -105,7 +105,7 @@ As a user, I want to see happy hour locations in a table sorted by rating so tha
 * Verify that if the user enters in a username that is not taken and all the fields are valid, then the user is taken to a page that says “Register Success”
 * Verify that if the user enters in the correct username and password credentials (that he or she registered with) in the login page, the user will be taken to the Happy Hour Restaurants page where the user will be able to see the username at the top right hand of the navbar 
 
-> User Story: As a registered user, I want my log in details and activity to be secure and not be shared to others so that I can keep my own personal information private.
+> [EPIC 5]User Story: As a registered user, I want my log in details and activity to be secure and not be shared to others so that I can keep my own personal information private.
 
 * Verify that if the user enters in a username or password that is not registered or a wrong username and password combination, the error message ‘Please enter a correct username and password. Note that both fields may be case-sensitive’ is displayed at the top 
 * Verify that if the user enters in the correct username and password combination, the user will be taken to the Happy Hour Restaurants page where the user will be able to see the username at the top right hand of the navbar and the list of Happy Hour restaurants on the left side and the map of Happy Hour restaurants on the right.
