@@ -27,6 +27,7 @@
 * If the user tries to access the admin dashboard by directly copying and paste the dashboard url into the address bar <webapp_url>/admin/dashboard/ while not logged in as admin, the dashboard url will redirect to the login page 
 
 > [EPIC 3] As a user, I want to see happy hour locations in a table sorted by rating so that I can make a decision on which happy hour location to go to. 
+
 * Navigate to <webapp_url>/happy-hour-restaurants/
 * Scroll through table on right hand side and check to see that data is placed in correct columns. 
 * Make sure that rating on the table is sorted in descending order. 
@@ -69,7 +70,7 @@
 * Click on the “Get Route” button and verify that a route is plotted from the user to the  restaurant. 
 * Verify that if user did not add any restaurants as their favorite, then their personal favorite page would have a message telling them that they do not have any restaurants marked as favorites.
 
-> [EPIC 4]User Story: As a user, I want the option to be able to log in using Twitter account so that I do not have to create a new account in the web application.
+> [EPIC 4] User Story: As a user, I want the option to be able to log in using Twitter account so that I do not have to create a new account in the web application.
 
 * Navigate to MochiOlive Happy Hour homepage. 
 * Make sure that there is a Twitter login button.
