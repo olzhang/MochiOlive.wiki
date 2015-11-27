@@ -28,7 +28,8 @@ As a user, I want to see happy hour locations in a table sorted by rating so tha
 * If the admin username and password entered is incorrect, then the user will not be directed to the admin dashboard.
 * If the user tries to access the admin dashboard by directly copying and paste the dashboard url into the address bar <webapp_url>/admin/dashboard/ while not logged in as admin, the dashboard url will redirect to the login page 
 
-> User Story: As a user, I want to see happy hour locations on the part of map I'm currently viewing so that I can choose a restaurant I can go to.
+> User Story: As a user, I want to see happy hour locations on the part of map I'm currently viewing so that I can choose a restaurant I can go to. 
+
 * Navigate to <webapp_url>/happy-hour-restaurants/
 * Make sure map is on the right hand side of the page and is properly loaded and there are map markers. 
 * Click on a map marker to show the pop up dialog.  
