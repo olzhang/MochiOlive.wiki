@@ -6,19 +6,19 @@ We have the following resources:
 * PUT: can’t do that, returns 400 bad request error
 * DELETE: can’t do that, returns 400 bad request error
 
-> /v1/restaurants/<restaurant>/
+`/v1/restaurants/<restaurant>/`
 * GET: returns information about specified restaurant (specified by id)
 * POST: can’t do that, returns 400 bad request error
 * PUT: edits attributes of specified restaurant
 * DELETE: deletes specified restaurant
 
-> /v1/favorites/user/<user>/
+`/v1/favorites/user/<user>/`
 * GET: returns list of favorite happy hour restaurants saved by specified user
 * POST: inserts a new favorite happy hour restaurant for specified user
 * PUT: can’t do that, returns 400 bad request error
 * DELETE: can’t do that, returns 400 bad request error
 
-> /v1/favorites/user/<user>/restaurant/<restaurant>/
+`/v1/favorites/user/<user>/restaurant/<restaurant>/`
 * GET: returns information about specified restaurant of specified user
 * POST: can’t do that, returns 400 bad request error
 * PUT: can’t do that, returns 400 bad request error
