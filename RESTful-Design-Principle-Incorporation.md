@@ -1,6 +1,6 @@
 We have the following resources: 
 
-> /v1/restaurants/  
+`/v1/restaurants/ `
 * GET: returns list of happy hour restaurants
 * POST: inserts a new happy hour restaurant
 * PUT: can’t do that, returns 400 bad request error
