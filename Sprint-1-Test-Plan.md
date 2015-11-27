@@ -16,8 +16,9 @@
 * Clicking on the button will cause the data to be updated (it will add the new entry to the table that has no duplicate) - this does not cover having a modified single attribute. This case will create another entry
 * Button is clickable and is available in admin page
 * Button is not available in other page
-* Clicking “Login as Admin”on the homepage will redirect the user to <webapp_url>/login/admin/ where the user can sign into the app as an admin using the admin username and password.
+* Clicking “Login as Admin”on the homepage will redirect the user to <webapp_url>/login/admin/ where the user can sign into the app as an admin using the admin username and password. 
 * If the credentials are correct, then the user will be redirected to <webapp_url>/admin/dashboard/ where the admin will be able to see a table containing info of all the entries in the database and “update” and “filter” buttons.
+* Verify that if the user does not have admin permission, then the user will not be directed to the <webapp_url>/admin/dashboard/ page even if the username/password combo is correct
 * Upon clicking “Logout” from the admin page at <webapp_url>/admin/dashboard/, the admin is loggedout of the app and redirected back to the homepage at <webapp_url>/happy-hour-restaurants/
 * If the admin username and password entered is incorrect, then the user will not be directed to the admin dashboard.
 * If the user tries to access the admin dashboard by directly copying and paste the dashboard url into the address bar <webapp_url>/admin/dashboard/ while not logged in as admin, the dashboard url will redirect to the login page 
