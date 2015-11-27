@@ -1,6 +1,6 @@
-**User Stories:
+> User Stories:
 As an admin, I want to see the updated parsed data in table format so that I can review it before publishing;
-As a user, I want to see happy hour locations in a table sorted by rating so that I can make a decision on which happy hour location to go to. **
+As a user, I want to see happy hour locations in a table sorted by rating so that I can make a decision on which happy hour location to go to. 
 
 * Navigate to <webapp_url>/happy-hour-restaurants/
 * Scroll through table on right hand side and check to see that data is placed in correct columns. 
